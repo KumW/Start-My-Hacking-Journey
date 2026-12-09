@@ -142,7 +142,7 @@ gregor:x:1001:1001::/home/gregor:/bin/bash
 
 Using the LFI to read `/proc/self/environ`, the Flask process's environment variables were exposed, including an AWS access key and secret key:
 
-![image](image.png)
+![image](images/queueimage1.png)
 
 ```
 LANG=C.UTF-8
