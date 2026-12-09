@@ -129,7 +129,7 @@ The app's file-fetching feature returns raw file contents without deserializing 
 
 Confirmed with `/etc/passwd`:
 
-![image](image.png)
+![Vulnerable to LFI PoC](images/queue_image2.png)
 
 Two non-system users were visible:
 
@@ -142,7 +142,7 @@ gregor:x:1001:1001::/home/gregor:/bin/bash
 
 Using the LFI to read `/proc/self/environ`, the Flask process's environment variables were exposed, including an AWS access key and secret key:
 
-![image](images/queueimage1.png)
+![Got the creds](images/queue_image3.png)
 
 ```
 LANG=C.UTF-8
