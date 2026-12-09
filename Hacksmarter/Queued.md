@@ -125,7 +125,7 @@ root@44.211.120.71: Permission denied (publickey).
 
 The app's file-fetching feature returns raw file contents without deserializing them, which allows arbitrary local file reads.
 
-![image](image.png)
+![Web Page](images/queue_image1.png)
 
 Confirmed with `/etc/passwd`:
 
