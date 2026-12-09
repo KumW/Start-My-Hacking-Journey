@@ -141,11 +141,19 @@ Configure and Verified the leaked keys belong to an IAM user called `web`:
 
 ```
 ┌──(kwk㉿oscp)-[~/hacksmarter/queued]
+└─$ aws configure --profile web                                                                                                            
+
+AWS Access Key ID [None]: [REDACT]
+AWS Secret Access Key [None]: [REDACT]
+Default region name [None]: us-east-1
+Default output format [None]: json
+
+┌──(kwk㉿oscp)-[~/hacksmarter/queued]
 └─$ aws sts get-caller-identity --profile queued
 {
-    "UserId": "AIDATV4RBSFGFPGBZIEK7",
-    "Account": "253170389324",
-    "Arn": "arn:aws:iam::253170389324:user/web"
+    "UserId": "[REDACT]",
+    "Account": "[REDACT]",
+    "Arn": "arn:aws:iam::[REDACT]:user/web"
 }
 ```
 
@@ -158,7 +166,7 @@ This user had permissions to list EC2 instances, which can expose instance user 
     "Reservations": [
         {
             "ReservationId": "r-05f190dec04007d98",
-            "OwnerId": "253170389324",
+            "OwnerId": "[REDACT]",
             "Groups": [],
             "Instances": [
                 {
