@@ -163,7 +163,7 @@ AWS_DEFAULT_REGION=us-east-1
 
 ## AWS Enumeration
 
-Verified the leaked keys belong to an IAM user called `web`:
+Configure and Verified the leaked keys belong to an IAM user called `web`:
 
 ```
 ┌──(kwk㉿oscp)-[~/hacksmarter/queued]
