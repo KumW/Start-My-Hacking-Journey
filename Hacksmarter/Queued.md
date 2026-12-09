@@ -45,33 +45,7 @@ Open 44.211.120.71:8080
 [>] Running script "nmap -vvv -p {{port}} -{{ipversion}} {{ip}} -A" on ip 44.211.120.71
 Depending on the complexity of the script, results may take some time to appear.
 [~] Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-09 04:19 -0800
-NSE: Loaded 158 scripts for scanning.
-NSE: Script Pre-scanning.
-NSE: Starting runlevel 1 (of 3) scan.
-Initiating NSE at 04:19
-Completed NSE at 04:19, 0.00s elapsed
-NSE: Starting runlevel 2 (of 3) scan.
-Initiating NSE at 04:19
-Completed NSE at 04:19, 0.00s elapsed
-NSE: Starting runlevel 3 (of 3) scan.
-Initiating NSE at 04:19
-Completed NSE at 04:19, 0.00s elapsed
-Initiating Ping Scan at 04:19
-Scanning 44.211.120.71 [4 ports]
-Completed Ping Scan at 04:19, 3.01s elapsed (1 total hosts)
-mass_dns: Using DNS server 172.31.0.2
-Initiating Parallel DNS resolution of 0 hosts. at 04:19
-Completed Parallel DNS resolution of 0 hosts. at 04:19, 0.00s elapsed
-Nmap scan report for 44.211.120.71 [host down, received no-response]
-NSE: Script Post-scanning.
-NSE: Starting runlevel 1 (of 3) scan.
-Initiating NSE at 04:19
-Completed NSE at 04:19, 0.00s elapsed
-NSE: Starting runlevel 2 (of 3) scan.
-Initiating NSE at 04:19
-Completed NSE at 04:19, 0.00s elapsed
-NSE: Starting runlevel 3 (of 3) scan.
-Initiating NSE at 04:19
+...
 Completed NSE at 04:19, 0.00s elapsed
 Read data files from: /usr/share/nmap
 Note: Host seems down. If it is really up, but blocking our ping probes, try -Pn
